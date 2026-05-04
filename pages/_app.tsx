@@ -71,7 +71,7 @@ export default function App({ Component, pageProps }: AppProps) {
           <div className={styles.gridicons}>
             <Link
               id="GitHub repository"
-              href="https://github.com/andriusmv/prep-gis"
+              href="https://github.com/SANABI-LL/prep-gis"
             >
               <p className={styles.gridicons}>
                 <IconBrandGithub color="gray" />
